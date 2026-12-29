@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><style>
+html {
+  background-color: #121212;
+}
+html.is-loading {
+  overflow: hidden;
+}
+html.is-loading body {
+  visibility: hidden;
+}
+html.is-loading::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-color: #121212;
+  z-index: 99998;
+}
+html.is-loading::after {
+  content: "";
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  width: 22px;
+  height: 22px;
+  margin: -11px 0 0 -11px;
+  border: 2px solid #2d2d2d;
+  border-top-color: #cecece;
+  border-radius: 50%;
+  animation: preloader-spin 0.8s linear infinite;
+  z-index: 99999;
+}
+@keyframes preloader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+</style><title>Gits</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains Mono:wght@400;700&amp;family=JetBrains Mono:ital,wght@0,400;0,600;1,400;1,600&amp;family=JetBrains Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Akash Agarwal"/><meta property="og:title" content="Gits"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Gits"/><meta name="twitter:description" content="Timeline: 10/2023 – 12/2023 Concepts: Shell Scripting, System Administration, Source Code Management, Automation, Configuration Management, Continuous Integration, Linux Source Code: GitHub Classification: Setup Automation Suite About Git Infrastructure Suite (Gits) is an infrastructure automation p..."/><meta property="og:description" content="Timeline: 10/2023 – 12/2023 Concepts: Shell Scripting, System Administration, Source Code Management, Automation, Configuration Management, Continuous Integration, Linux Source Code: GitHub Classification: Setup Automation Suite About Git Infrastructure Suite (Gits) is an infrastructure automation p..."/><meta property="og:image:alt" content="Timeline: 10/2023 – 12/2023 Concepts: Shell Scripting, System Administration, Source Code Management, Automation, Configuration Management, Continuous Integration, Linux Source Code: GitHub Classification: Setup Automation Suite About Git Infrastructure Suite (Gits) is an infrastructure automation p..."/><meta property="og:image" content="https://myselfakashagarwal.github.io/static/og-image.png"/><meta property="og:image:url" content="https://myselfakashagarwal.github.io/static/og-image.png"/><meta name="twitter:image" content="https://myselfakashagarwal.github.io/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="myselfakashagarwal.github.io"/><meta property="og:url" content="https://myselfakashagarwal.github.io/Projects/Gits"/><meta property="twitter:url" content="https://myselfakashagarwal.github.io/Projects/Gits"/><link rel="icon" href="../static/icon.png?v=green" type="image/png"/><meta name="description" content="Timeline: 10/2023 – 12/2023 Concepts: Shell Scripting, System Administration, Source Code Management, Automation, Configuration Management, Continuous Integration, Linux Source Code: GitHub Classification: Setup Automation Suite About Git Infrastructure Suite (Gits) is an infrastructure automation p..."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL2FwcC9xdWFydHovcXVhcnR6L2NvbXBvbmVudHMvc3R5bGVzIiwic291cmNlcyI6WyJtZXJtYWlkLmlubGluZS5zY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBOztBQUdGO0VBQ0U7RUFDQTs7QUFHRjtFQUNFOzs7QUFLRjtFQUNFO0VBQ0E7OztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBOztBQUdGO0VBQ0U7RUFDQTs7QUFJSjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTs7QUFJRjtFQUNFO0VBQ0E7RUFDQSIsInNvdXJjZXNDb250ZW50IjpbIi5leHBhbmQtYnV0dG9uIHtcbiAgcG9zaXRpb246IGFic29sdXRlO1xuICBkaXNwbGF5OiBmbGV4O1xuICBmbG9hdDogcmlnaHQ7XG4gIHBhZGRpbmc6IDAuNHJlbTtcbiAgbWFyZ2luOiAwLjNyZW07XG4gIHJpZ2h0OiAwOyAvLyBOT1RFOiByaWdodCB3aWxsIGJlIHNldCBpbiBtZXJtYWlkLmlubGluZS50c1xuICBjb2xvcjogdmFyKC0tZ3JheSk7XG4gIGJvcmRlci1jb2xvcjogdmFyKC0tZGFyayk7XG4gIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgYm9yZGVyOiAxcHggc29saWQ7XG4gIGJvcmRlci1yYWRpdXM6IDVweDtcbiAgb3BhY2l0eTogMDtcbiAgdHJhbnNpdGlvbjogMC4ycztcblxuICAmID4gc3ZnIHtcbiAgICBmaWxsOiB2YXIoLS1saWdodCk7XG4gICAgZmlsdGVyOiBjb250cmFzdCgwLjMpO1xuICB9XG5cbiAgJjpob3ZlciB7XG4gICAgY3Vyc29yOiBwb2ludGVyO1xuICAgIGJvcmRlci1jb2xvcjogdmFyKC0tc2Vjb25kYXJ5KTtcbiAgfVxuXG4gICY6Zm9jdXMge1xuICAgIG91dGxpbmU6IDA7XG4gIH1cbn1cblxucHJlIHtcbiAgJjpob3ZlciA+IC5leHBhbmQtYnV0dG9uIHtcbiAgICBvcGFjaXR5OiAxO1xuICAgIHRyYW5zaXRpb246IDAuMnM7XG4gIH1cbn1cblxuI21lcm1haWQtY29udGFpbmVyIHtcbiAgcG9zaXRpb246IGZpeGVkO1xuICBjb250YWluOiBsYXlvdXQ7XG4gIHotaW5kZXg6IDk5OTtcbiAgbGVmdDogMDtcbiAgdG9wOiAwO1xuICB3aWR0aDogMTAwdnc7XG4gIGhlaWdodDogMTAwdmg7XG4gIG92ZXJmbG93OiBoaWRkZW47XG4gIGRpc3BsYXk6IG5vbmU7XG4gIGJhY2tkcm9wLWZpbHRlcjogYmx1cig0cHgpO1xuICBiYWNrZ3JvdW5kOiByZ2JhKDAsIDAsIDAsIDAuNSk7XG5cbiAgJi5hY3RpdmUge1xuICAgIGRpc3BsYXk6IGlubGluZS1ibG9jaztcbiAgfVxuXG4gICYgPiAjbWVybWFpZC1zcGFjZSB7XG4gICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1saWdodCk7XG4gICAgYm9yZGVyLXJhZGl1czogNXB4O1xuICAgIHBvc2l0aW9uOiBmaXhlZDtcbiAgICB0b3A6IDUwJTtcbiAgICBsZWZ0OiA1MCU7XG4gICAgdHJhbnNmb3JtOiB0cmFuc2xhdGUoLTUwJSwgLTUwJSk7XG4gICAgaGVpZ2h0OiA4MHZoO1xuICAgIHdpZHRoOiA4MHZ3O1xuICAgIG92ZXJmbG93OiBoaWRkZW47XG5cbiAgICAmID4gLm1lcm1haWQtY29udGVudCB7XG4gICAgICBwb3NpdGlvbjogcmVsYXRpdmU7XG4gICAgICB0cmFuc2Zvcm0tb3JpZ2luOiAwIDA7XG4gICAgICB0cmFuc2l0aW9uOiB0cmFuc2Zvcm0gMC4xcyBlYXNlO1xuICAgICAgb3ZlcmZsb3c6IHZpc2libGU7XG4gICAgICBtaW4taGVpZ2h0OiAyMDBweDtcbiAgICAgIG1pbi13aWR0aDogMjAwcHg7XG5cbiAgICAgIHByZSB7XG4gICAgICAgIG1hcmdpbjogMDtcbiAgICAgICAgYm9yZGVyOiBub25lO1xuICAgICAgfVxuXG4gICAgICBzdmcge1xuICAgICAgICBtYXgtd2lkdGg6IG5vbmU7XG4gICAgICAgIGhlaWdodDogYXV0bztcbiAgICAgIH1cbiAgICB9XG5cbiAgICAmID4gLm1lcm1haWQtY29udHJvbHMge1xuICAgICAgcG9zaXRpb246IGFic29sdXRlO1xuICAgICAgYm90dG9tOiAyMHB4O1xuICAgICAgcmlnaHQ6IDIwcHg7XG4gICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgZ2FwOiA4cHg7XG4gICAgICBwYWRkaW5nOiA4cHg7XG4gICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodCk7XG4gICAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgYm9yZGVyLXJhZGl1czogNnB4O1xuICAgICAgYm94LXNoYWRvdzogMCAycHggNHB4IHJnYmEoMCwgMCwgMCwgMC4xKTtcbiAgICAgIHotaW5kZXg6IDI7XG5cbiAgICAgIC5tZXJtYWlkLWNvbnRyb2wtYnV0dG9uIHtcbiAgICAgICAgZGlzcGxheTogZmxleDtcbiAgICAgICAgYWxpZ24taXRlbXM6IGNlbnRlcjtcbiAgICAgICAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7XG4gICAgICAgIHdpZHRoOiAzMnB4O1xuICAgICAgICBoZWlnaHQ6IDMycHg7XG4gICAgICAgIHBhZGRpbmc6IDA7XG4gICAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgICAgY29sb3I6IHZhcigtLWRhcmspO1xuICAgICAgICBib3JkZXItcmFkaXVzOiA0cHg7XG4gICAgICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICAgICAgZm9udC1zaXplOiAxNnB4O1xuICAgICAgICBmb250LWZhbWlseTogdmFyKC0tYm9keUZvbnQpO1xuICAgICAgICB0cmFuc2l0aW9uOiBhbGwgMC4ycyBlYXNlO1xuXG4gICAgICAgICY6aG92ZXIge1xuICAgICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIH1cblxuICAgICAgICAmOmFjdGl2ZSB7XG4gICAgICAgICAgdHJhbnNmb3JtOiB0cmFuc2xhdGVZKDFweCk7XG4gICAgICAgIH1cblxuICAgICAgICAvLyBTdHlsZSB0aGUgcmVzZXQgYnV0dG9uIGRpZmZlcmVudGx5XG4gICAgICAgICY6bnRoLWNoaWxkKDIpIHtcbiAgICAgICAgICB3aWR0aDogYXV0bztcbiAgICAgICAgICBwYWRkaW5nOiAwIDEycHg7XG4gICAgICAgICAgZm9udC1zaXplOiAxNHB4O1xuICAgICAgICB9XG4gICAgICB9XG4gICAgfVxuICB9XG59XG4iXX0= */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://myselfakashagarwal.github.io/index.xml"/><script>
+(() => {
+  if (window.__preloaderInit) return
+  window.__preloaderInit = true
+
+  const root = document.documentElement
+  root.classList.add("is-loading")
+
+  let revealed = false
+  const reveal = () => {
+    if (revealed) return
+    revealed = true
+    requestAnimationFrame(() => root.classList.remove("is-loading"))
+  }
+
+  const afterLoad = () => {
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(reveal, reveal)
+    } else {
+      reveal()
+    }
+  }
+
+  if (document.readyState === "complete") {
+    afterLoad()
+  } else {
+    window.addEventListener("load", afterLoad, { once: true })
+  }
+  window.setTimeout(reveal, 10000)
+})()
+</script><script>
+(() => {
+  const win = window
+  if (win.__scrollProgressInit) return
+  win.__scrollProgressInit = true
+
+  const update = () => {
+    const bar = document.querySelector(".scroll-progress")
+    if (!bar) return
+    const max = document.documentElement.scrollHeight - window.innerHeight
+    const progress = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0
+    bar.style.transform = "scaleX(" + progress + ")"
+  }
+
+  window.addEventListener("scroll", update, { passive: true })
+  window.addEventListener("resize", update)
+  document.addEventListener("nav", update)
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", update, { once: true })
+  } else {
+    update()
+  }
+})()
+</script><script>
+(() => {
+  const win = window
+  if (win.__mobileNavInit) return
+  win.__mobileNavInit = true
+
+  const root = document.documentElement
+  const isOpen = () => root.classList.contains("mobile-nav-open")
+
+  const setOpen = (open) => {
+    root.classList.toggle("mobile-nav-open", open)
+    const toggle = document.querySelector(".mobile-nav-toggle")
+    const panel = document.getElementById("mobile-nav-panel")
+    if (toggle) {
+      toggle.setAttribute("aria-expanded", String(open))
+      toggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation")
+    }
+    if (panel) panel.setAttribute("aria-hidden", String(!open))
+  }
+
+  const focusToggle = () => {
+    const toggle = document.querySelector(".mobile-nav-toggle")
+    if (toggle) toggle.focus()
+  }
+
+  const close = () => {
+    if (isOpen()) setOpen(false)
+  }
+
+  document.addEventListener("click", (event) => {
+    const target = event.target instanceof Element ? event.target : null
+    if (!target) return
+
+    if (target.closest(".mobile-nav-toggle")) {
+      setOpen(!isOpen())
+      if (isOpen()) {
+        const panel = document.getElementById("mobile-nav-panel")
+        const first = panel && panel.querySelector("a[href], button")
+        if (first) first.focus()
+      } else {
+        focusToggle()
+      }
+      return
+    }
+
+    if (target.closest("[data-mobile-nav-close]")) {
+      close()
+      focusToggle()
+      return
+    }
+
+    if (target.closest(".mobile-nav-panel a")) {
+      close()
+    }
+  })
+
+  document.addEventListener("keydown", (event) => {
+    if (!isOpen()) return
+
+    if (event.key === "Escape") {
+      close()
+      focusToggle()
+      return
+    }
+
+    if (event.key === "Tab") {
+      const panel = document.getElementById("mobile-nav-panel")
+      if (!panel) return
+      const focusables = panel.querySelectorAll("a[href], button:not([disabled])")
+      if (!focusables.length) return
+      const first = focusables[0]
+      const last = focusables[focusables.length - 1]
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault()
+        last.focus()
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault()
+        first.focus()
+      }
+    }
+  })
+
+  document.addEventListener("nav", close)
+
+  const desktop = window.matchMedia("(min-width: 801px)")
+  if (desktop.addEventListener) {
+    desktop.addEventListener("change", (event) => {
+      if (event.matches) close()
+    })
+  }
+})()
+</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://myselfakashagarwal.github.io/#person","name":"Akash Agarwal","url":"https://myselfakashagarwal.github.io/","email":"myselfakashagarwal@gmail.com","jobTitle":"DevOps & Cloud Infrastructure","description":"Focused on DevOps, cloud infrastructure, site reliability engineering, automation, and distributed systems.","address":{"@type":"PostalAddress","addressLocality":"Mohali","addressRegion":"Punjab","addressCountry":"IN"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Chandigarh University","address":{"@type":"PostalAddress","addressLocality":"Mohali","addressRegion":"Punjab","addressCountry":"IN"}},"knowsAbout":["DevOps","Cloud Computing","Site Reliability Engineering","Linux","Shell Scripting","Git","Jenkins","GitHub Actions","AWS","Docker","Kubernetes","Terraform","ArgoCD","Java","Maven","Spring Boot","Prometheus","Grafana","Alertmanager","Node.js","Express.js","JavaScript","SQL","MySQL","Apache Kafka","Hadoop","System Design","Distributed Systems","Microservices"],"sameAs":["https://www.linkedin.com/in/myselfakashagarwal/","https://github.com/myselfakashagarwal"]}</script></head><body data-slug="Projects/Gits"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Akash Agarwal</a></h2><div class="spacer mobile-only"></div><nav class="site-nav desktop-only" aria-label="Site navigation"><ul class="site-nav-list"><li><a href="../Experience">Experience</a></li><li><a href="../Education">Education</a></li><li><a href="../Skills">Skills</a></li><li class="site-nav-group"><a href="../Projects/Dstroman">Projects</a><ul class="site-nav-children"><li><a href="../Projects/Dstroman">Dstroman</a></li><li><a href="../Projects/Gits" class="active" aria-current="page">Gits</a></li><li><a href="../Projects/Monc">Monc</a></li><li><a href="../Projects/OrderLakeHouse">OrderLakeHouse</a></li></ul></li></ul></nav><div class="search desktop-only"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div><div class="mobile-nav mobile-only"><button type="button" class="mobile-nav-toggle" aria-label="Open navigation" aria-controls="mobile-nav-panel" aria-expanded="false"><span class="mobile-nav-burger" aria-hidden="true"><span></span><span></span><span></span></span></button><div class="mobile-nav-backdrop" data-mobile-nav-close></div><aside id="mobile-nav-panel" class="mobile-nav-panel" aria-label="Navigation menu" aria-hidden="true"><nav class="site-nav mobile-nav-links" aria-label="Site navigation"><ul class="site-nav-list"><li><a href="../">Home</a></li><li><a href="../Experience">Experience</a></li><li><a href="../Education">Education</a></li><li><a href="../Skills">Skills</a></li><li class="site-nav-group"><a href="../Projects/Dstroman">Projects</a><ul class="site-nav-children"><li><a href="../Projects/Dstroman">Dstroman</a></li><li><a href="../Projects/Gits" class="active" aria-current="page">Gits</a></li><li><a href="../Projects/Monc">Monc</a></li><li><a href="../Projects/OrderLakeHouse">OrderLakeHouse</a></li></ul></li></ul></nav></aside></div></div><div class="center"><div class="page-header"><div class="popover-hint"><h1 class="article-title">Gits</h1></div></div><article class="popover-hint"><p><strong>Timeline:</strong> 10/2023 – 12/2023<br/>
+<strong>Concepts:</strong> Shell Scripting, System Administration, Source Code Management, Automation, Configuration Management, Continuous Integration, Linux<br/>
+<strong>Source Code:</strong> <a href="https://github.com/myselfakashagarwal/gits" class="external">GitHub<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a><br/>
+<strong>Classification:</strong> Setup Automation Suite</p>
+<h2 id="about">About<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#about" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>Git Infrastructure Suite (Gits)</strong> is an infrastructure automation project designed to standardize the deployment and administration of self-hosted GitLab Community Edition. The project encapsulates infrastructure provisioning, platform configuration, secure remote access, and operational setup into a reproducible deployment workflow, enabling consistent Git hosting environments with minimal manual intervention.</p>
+<h3 id="requirement">Requirement<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#requirement" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>Deploying and operating a self-hosted Git platform required coordinating infrastructure provisioning, dependency installation, platform configuration, service initialization, network exposure, secure remote access, and ongoing administration. Performing these tasks manually introduced configuration drift, deployment inconsistencies, and operational overhead, making repeatable infrastructure provisioning difficult across different Linux environments.</p>
+<h3 id="solution">Solution<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#solution" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>The project establishes a standardized deployment workflow that automates the provisioning and configuration of a complete self-hosted Git platform. Cross-distribution automation provisions the underlying infrastructure, installs GitLab Community Edition, configures required system services, initializes the platform, and prepares the operating environment through a consistent deployment process.</p>
+<p>Supporting infrastructure components, including Cockpit for system administration and Cloudflared Tunnels for secure remote connectivity, are integrated into the deployment workflow, allowing infrastructure management and external access to be provisioned alongside the Git platform without requiring manual network configuration.</p>
+<p>By encapsulating infrastructure provisioning, platform configuration, and operational setup within reusable automation, the project transforms a traditionally manual deployment into a reproducible and maintainable deployment model that can be executed consistently across supported Linux distributions.</p>
+<h3 id="outcome">Outcome<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#outcome" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>The project established a repeatable deployment process for self-hosted Git infrastructure that significantly reduced manual configuration effort while improving deployment consistency across Linux environments.</p>
+<p>Infrastructure provisioning, platform configuration, secure remote access, and administrative tooling became part of a unified automation workflow, reducing operational overhead, minimizing configuration drift, and simplifying ongoing platform management.</p></article><hr/><div class="page-footer"></div></div><div class="right sidebar"></div><div class="scroll-progress" aria-hidden="true"></div></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../postscript.js" type="module" data-persist="true"></script></html>

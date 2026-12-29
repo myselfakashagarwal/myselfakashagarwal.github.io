@@ -1,0 +1,49 @@
+# Akash Agarwal
+
+> Akash Agarwal is focused on DevOps, cloud infrastructure, site reliability engineering, automation, and distributed systems.
+
+## Profile
+
+- Name: Akash Agarwal
+- Role: DevOps & Cloud Infrastructure
+- Email: myselfakashagarwal@gmail.com
+- Website: https://myselfakashagarwal.github.io/
+- LinkedIn: https://www.linkedin.com/in/myselfakashagarwal/
+- GitHub: https://github.com/myselfakashagarwal
+
+## Experience
+
+- DevOps Intern at Milkbasket (Apr 2024 – May 2024), Gurugram, Haryana, India: AWS IAM governance, access control, Jenkins CI/CD pipelines, monitoring with Prometheus and Grafana, Kubernetes operations, and ArgoCD GitOps deployments.
+
+## Education
+
+- Master of Computer Applications (MCA), Chandigarh University, Mohali, Punjab (2025–2027): Cloud Computing & DevOps.
+- Bachelor of Computer Applications (BCA), Chandigarh University, Mohali, Punjab (2022–2025): Augmented Reality & Virtual Reality.
+
+## Skills
+
+- System Administration: Linux, Shell Scripting
+- Version Control & CI/CD: Git, Jenkins, GitHub Actions
+- Cloud Computing: AWS IAM, EC2, VPC, S3, RDS, ECR, ECS, EKS, Terraform
+- Containerization & Orchestration: Docker, Kubernetes, ArgoCD
+- Backend Development: Core Java, Maven, Spring Boot
+- Site Reliability Engineering & Observability: Prometheus, PromQL, Grafana, Alertmanager, Exporters
+- Web Development: Node.js, Express.js, HTML5, CSS3, JavaScript
+- Databases: SQL, MySQL
+- Big Data: Apache Kafka, Hadoop
+- Software Engineering: System Design, Design Patterns, SOLID Principles, Distributed Systems, Microservices, Troubleshooting & Debugging, Networking, Operating Systems, DBMS
+
+## Pages
+
+- [About](https://myselfakashagarwal.github.io/)
+- [Experience](https://myselfakashagarwal.github.io/Experience)
+- [Education](https://myselfakashagarwal.github.io/Education)
+- [Skills](https://myselfakashagarwal.github.io/Skills)
+- [Projects](https://myselfakashagarwal.github.io/Projects/)
+
+## Projects
+
+- [Dstroman](https://myselfakashagarwal.github.io/Projects/Dstroman): terminal-based Docker administration utility.
+- [Gits](https://myselfakashagarwal.github.io/Projects/Gits): self-hosted GitLab infrastructure automation suite.
+- [Monc](https://myselfakashagarwal.github.io/Projects/Monc): modular observability and monitoring infrastructure framework.
+- [OrderLakeHouse](https://myselfakashagarwal.github.io/Projects/OrderLakeHouse): event-driven distributed data platform and SaaS prototype.
